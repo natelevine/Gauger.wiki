@@ -20,11 +20,11 @@ We're gonna GAUGE your sentiments with this Ricoh Theta, HPE on Demand and Corta
 
 [Role play as Donald Trump]
 
-Should there be a database that tracks the Muslims that are in this country?
+_Should there be a database that tracks the Muslims that are in this country?_
 
 Oh, I'd certainly implement that. **Absolutely.**
 
-It would stop people from coming in illegally.
+**It would stop people from coming in illegally.**
 
   
 _**NATE** _
