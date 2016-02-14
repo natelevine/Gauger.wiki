@@ -33,6 +33,10 @@ _**NATE**_
 
 We're using Cortana Analytics emotion recognition and speech to text APIs.
 
+_**ALEX**_
+
+At the same time, we are translating speech to text and performing a sentiment analysis using HPE's HavenOnDemand. This allows for a comparison between the sentiment of the content and the sentiment of the audience.
+
 _**YOSHIO**_
 
 This use case is for politicians and their campaign managers. Gauge lets campaign managers benchmark their Comms effectiveness and ad spend efficiencies. 
