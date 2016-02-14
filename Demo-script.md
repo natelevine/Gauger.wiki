@@ -1,4 +1,4 @@
-**YOSHIO**
+**_**YOSHIO**_**
 
 Hi, we're **GAUGE**, live audience metrics with Cortana Analytics.
 
