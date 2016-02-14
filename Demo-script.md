@@ -38,4 +38,4 @@ This use case is for politicians and their campaign managers. Gauge enables camp
 
 It could also be used for CEOs in earnings calls. Twitter's started to use Periscope in their earnings calls. 
 
-Imagine when we can Gauge investor sentiments about how a company's doing?!
+Imagine when we can _**Gauge**_ investor sentiments about how a company's doing?!
