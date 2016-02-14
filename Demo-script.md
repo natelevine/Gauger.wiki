@@ -8,7 +8,7 @@ The pundits have their sentiments about candidates and their communication style
 
 Bernie's a "socialist" and Donald's favorite word is "I". 
   
-But that's just the pundits. What about you guys? Let's imagine I'm a 2016 candidate. 
+But that's the pundits. What about you guys? Let's imagine I'm a 2016 candidate. 
   
 We're gonna GAUGE your sentiments with this Ricoh Theta, HPE on Demand and Cortana Analytics' emotion recognition and speech to text APIs.
 
