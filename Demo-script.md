@@ -34,7 +34,7 @@ Explain the tech in 30 seconds
 
 _**YOSHIO**_
 
-This use case is for politicians and their campaign managers. Gauge enables campaign managers to benchmark their Comms effectiveness and ad spend efficiencies. 
+This use case is for politicians and their campaign managers. Gauge lets campaign managers benchmark their Comms effectiveness and ad spend efficiencies. 
 
 It could also be used for CEOs in earnings calls. Twitter's started to use Periscope in their earnings calls. 
 
