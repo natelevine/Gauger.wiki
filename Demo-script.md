@@ -41,6 +41,6 @@ It could also be used for CEOs in earnings calls. Twitter's started to use Peris
 
 Imagine when we _**gauge**_ investor sentiments. Companies and politicians spend $ billions every quarter getting their Comms spot on.
 
-Apple acquired Emotient for $50-100 million and that took them 5 years to put that tech together. We've stitched it together in under 8 hours with Cortana Analytics, HPE on Demand and Ricoh Theta. 
+Now, Apple acquired Emotient for $50-100 million and that took them 5 years to put that tech together. We've stitched it together in under 8 hours with Cortana Analytics, HPE on Demand and Ricoh Theta. 
 
 **Let's GAUGE it!**
