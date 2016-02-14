@@ -31,8 +31,7 @@ Oh, I'd certainly implement that. **Absolutely.**
   
 _**NATE**_
 
-Explain the tech in 30 seconds
-
+We're using Cortana Analytics emotion recognition and speech to text APIs.
 
 _**YOSHIO**_
 
