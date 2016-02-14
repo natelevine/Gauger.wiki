@@ -1,6 +1,6 @@
 _**YOSHIO**_
 
-Hi, we're **GAUGE**, live audience metrics with Cortana Analytics.
+Hey, we're **GAUGE**, live audience metrics with Cortana Analytics.
 
 So 2016's election year and **$6 billion** will be spent on marketing and getting us to vote. 
 
@@ -8,7 +8,7 @@ The pundits have their sentiments about candidates and their communication style
 
 Bernie's a "socialist" and Donald's favorite word is "I". 
   
-But that's the pundits. What about you guys? Let's imagine I'm a 2016 candidate. 
+But that's the pundits. What about you guys? Let's imagine I'm the Donald. 
 
 {Click through from gauge.html to dashboard.html via Gauge logo.}
 
