@@ -35,7 +35,7 @@ We're using Cortana Analytics emotion recognition and speech to text APIs.
 
 _**ALEX**_
 
-At the same time, we are translating speech to text and performing a sentiment analysis using HPE's HavenOnDemand. This allows for a comparison between the sentiment of the content and the sentiment of the audience.
+At the same time, we are translating speech to text and performing a sentiment analysis using HPE's HavenOnDemand. This allows for a comparison between the intended sentiment of the speaker and the reaction of the audience.
 
 _**YOSHIO**_
 
