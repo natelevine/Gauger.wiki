@@ -1,4 +1,4 @@
-**_**YOSHIO**_**
+_**YOSHIO**_
 
 Hi, we're **GAUGE**, live audience metrics with Cortana Analytics.
 
@@ -27,12 +27,12 @@ Oh, I'd certainly implement that. **Absolutely.**
 It would stop people from coming in illegally.
 
   
-**NATE ** 
+_**NATE** _
 
 Explain the tech in 30 seconds
 
 
-**YOSHIO**
+_**YOSHIO**_
 
 This use case is for politicians and their campaign managers. Gauge enables campaign managers to benchmark their Comms effectiveness and ad spend efficiencies. 
 
