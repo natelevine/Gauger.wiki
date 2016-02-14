@@ -4,7 +4,7 @@ Hi, we're **GAUGE**, live audience metrics with Cortana Analytics.
 
 So 2016's election year and **$6 billion** will be spent on marketing and getting us to vote. 
 
-The pundits have their sentiments on candidates and their communication styles.
+The pundits have their sentiments about candidates and their communication styles.
 
 Bernie's a "socialist" and Donald's favorite word is "I". 
   
